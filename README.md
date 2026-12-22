@@ -24,4 +24,4 @@ Does not support floating points.
 
 ![gif]
 
-[gif]: https://giphy.com/gifs/thomas-and-friends-the-tank-engine-WXmOOwhb6nU1sVs5f1 
+[gif]: https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHpkdDZwdWoxNjVkYzByNHpucXU4bDI0bmZkOGYxcDV6eWt1aGt6dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WXmOOwhb6nU1sVs5f1/giphy.gif

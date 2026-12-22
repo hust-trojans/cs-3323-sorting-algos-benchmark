@@ -12,6 +12,7 @@ DataFile::DataFile(std::string file_path) {
   std::string current_line;
 
   while (std::getline(data, current_line)) {
+    // converts to int as the vector is of int type
     int current_value = std::stoi(current_line);
     data_.push_back(current_value);
   }
